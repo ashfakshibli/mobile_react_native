@@ -1,5 +1,8 @@
 # Welcome to your Expo app 👋
 
+> [!CAUTION]
+> **Archived security notice:** This learning project is not maintained or deployed. Its locked Expo/React Native toolchain has known high- and critical-severity dependency advisories. Do not use it as a production application or install its dependencies on a sensitive workstation. Start from a currently supported Expo template instead.
+
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
 ## Get started
